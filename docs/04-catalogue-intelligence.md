@@ -13,6 +13,10 @@ overwhelming wall of near-identical tiles that no shopper will scroll through.
 
 The work here was turning *data completeness* into *shopping usability*.
 
+![Bedroom grid: 138 ranges standing in for thousands of pieces, with family grouping and filters](../assets/bedroom-grid.png)
+
+<p align="center"><em>138 browsable ranges in place of thousands of individual products — each card an "N pieces" family, with live filter counts (138 / 6,446).</em></p>
+
 ## Colourway grouping
 
 The same design in six colours should be **one** listing with a colour picker —

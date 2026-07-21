@@ -3,6 +3,8 @@
 **A full-stack, multi-brand furniture e-commerce platform — built and operated as
 a real business, not a demo.**
 
+![The storefront homepage](../assets/home.png)
+
 ## What it is
 
 [Cwtch Comfort](https://www.cwtchcomfort.com) is a live furniture retailer serving

@@ -3,6 +3,10 @@
 > The engineering behind **[Cwtch Comfort](https://www.cwtchcomfort.com)** — a
 > live, multi-brand furniture e-commerce platform I designed, built, and run.
 
+![The Cwtch Comfort storefront](./assets/home.png)
+
+<p align="center"><em>The live storefront at <a href="https://www.cwtchcomfort.com">cwtchcomfort.com</a>. Everything below is how it's built.</em></p>
+
 Most of my strongest work lives in a private production repository. **This is the
 public record of it** — the problems, the decisions, and the results — documented
 in enough depth to show the craft, without exposing the platform's internals,
@@ -50,6 +54,29 @@ flowchart LR
     API --> ORD[("Order store")]
 ```
 
+## A visual tour
+
+**The shop — 6,446 products, made browsable.** Filters with live facet counts,
+plus colourway and family grouping, turn an overwhelming catalogue into something
+a human can actually shop. (Here: 336 sofa *ranges* standing in for thousands of
+individual pieces.)
+
+![Shop grid with filters and range grouping](./assets/shop-grid.png)
+
+**Made-to-order, configured.** The wardrobe builder walks a shopper through
+finish, width, door style, and trim — inferring which combinations are valid from
+source data that never states them outright. *(Supplier mark redacted.)*
+
+![The wardrobe configurator](./assets/configurator.png)
+
+**A product page built around photography.** Real dimensions, a size grid, a
+free finish switcher across dozens of swatches, and honest VAT-inclusive pricing
+with genuine savings.
+
+![Product detail page](./assets/product-page.png)
+
+---
+
 ## What's inside
 
 Seven case studies, each a real problem → the approach → the measured outcome:
@@ -91,8 +118,9 @@ Short, sanitized code excerpts illustrating a few of the key patterns live in
 This is a deliberately careful portfolio. It contains **no** production source,
 **no** supplier identities or trade terms, **no** pricing or margin data, and
 **no** security or infrastructure configuration. Descriptions stay at the level
-of *what and why*, never *how to reproduce or exploit*. That restraint is part
-of the work: the platform is a live business and a foundation I intend to
+of *what and why*, never *how to reproduce or exploit*. Screenshots are of the
+public live storefront, with supplier brand marks omitted. That restraint is
+part of the work: the platform is a live business and a foundation I intend to
 productise.
 
 ## License & contact

@@ -3,6 +3,10 @@
 **A made-to-order wardrobe builder that infers valid combinations from price
 lists that never actually state them.**
 
+![The wardrobe configurator: finish, width, door style, and trim steps](../assets/configurator.png)
+
+<p align="center"><em>Finish → width (with live door-count) → door style → trim, each step derived from the source data. Supplier mark redacted.</em></p>
+
 ## The problem
 
 The most complex products in the catalogue are made-to-order fitted wardrobes:

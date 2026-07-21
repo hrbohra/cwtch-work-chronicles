@@ -3,6 +3,10 @@
 **Taking real money, safely — payments, tamper-proof pricing, orders, admin, and
 compliance.**
 
+![Product page: size grid, finish swatches, VAT-inclusive pricing with a genuine saving](../assets/product-page.png)
+
+<p align="center"><em>Every price shown is validated server-side at checkout — the client is never trusted to say what anything costs.</em></p>
+
 ## The problem
 
 A catalogue is a brochure until it can take an order. Turning it into a shop that
