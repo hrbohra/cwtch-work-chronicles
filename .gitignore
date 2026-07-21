@@ -1,0 +1,23 @@
+# This repository is documentation only — it should never contain build
+# artefacts, real data, or anything sensitive. These rules are a safety net.
+
+# Never commit secrets or environment config
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials*
+
+# Never commit real catalogue, supplier, or pricing data
+*.csv
+*.xlsx
+data/
+products.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
